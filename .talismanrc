@@ -1,0 +1,6 @@
+fileignoreconfig:
+  - filename: src/spy.ts
+    checksum: c2268dfe7524c5e3c7fd2c808fb917264d7168e179a8adb063a968762a6d0e52
+  - filename: .eslintrc
+    checksum: d860e47c7a37bc36a9e32b1ee5863cc6a39abdf2c5bcd4c66fd45d8fa5c67c5b
+version: "1.0"
